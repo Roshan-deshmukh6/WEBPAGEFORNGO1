@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NGO Website</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Google Font (Optional but improves design) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="NGOWEBPAGE.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img
+            src="https://bastikipathshala.org/wp-content/uploads/2024/02/Basti_Ki_Pathshala-_Official_Logo-removebg-preview.png"
+            alt="Basti ki pathshala Logo"
+            height="100px"
+            class="for-logo"
+          />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#volunteer">Volunteer</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero py-5 mt-5">
+        <div class="container text-center">
+          <h1>Making the World a Better Place</h1>
+
+          <a href="#volunteer" class="btn btn-primary btn-lg">Join Us</a>
+        </div>
+      </section>
+
+      <!-- About Us Section -->
+      <section id="about" class="py-5">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-6">
+              <div
+                id="aboutCarousel"
+                class="carousel slide"
+                data-bs-ride="carousel"
+              >
+                <div class="carousel-inner rounded shadow">
+                  <div class="carousel-item active">
+                    <img
+                      src="https://bastikipathshala.org/wp-content/uploads/2024/02/IMG_20220925_133943-scaled.jpg"
+                      class="d-block w-100"
+                      alt="Slide 1"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="https://rajfoundation.co.in/wp-content/uploads/2021/03/IMG-4076-scaled.jpg"
+                      class="d-block w-100"
+                      alt="Slide 2"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="https://assets.telegraphindia.com/telegraph/2020/Sep/1600528419_2009insight-lead-final.jpg"
+                      class="d-block w-100"
+                      alt="Slide 3"
+                    />
+                  </div>
+                </div>
+                <button
+                  class="carousel-control-prev"
+                  type="button"
+                  data-bs-target="#aboutCarousel"
+                  data-bs-slide="prev"
+                >
+                  <span
+                    class="carousel-control-prev-icon"
+                    aria-hidden="true"
+                  ></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button
+                  class="carousel-control-next"
+                  type="button"
+                  data-bs-target="#aboutCarousel"
+                  data-bs-slide="next"
+                >
+                  <span
+                    class="carousel-control-next-icon"
+                    aria-hidden="true"
+                  ></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <h2 class="for-heding2">About Us</h2>
+              <p class="for-paragraph">
+                Basti Ki Pathshala Foundation is a Government-registered
+                organization established under the Indian Societies Act of 1860.
+                We are a grassroots organization dedicated to breaking the
+                barriers of education in underserved communities. Founded with a
+                mission to provide quality education to children living in slum
+                areas, we strive to create a nurturing learning environment
+                where every child has the opportunity to thrive. Through
+                innovative teaching methods, community engagement, and
+                partnerships, we empower children with the knowledge and skills
+                they need to build a brighter future. Our commitment extends
+                beyond the classroom as we work towards bridging the educational
+                gap and fostering long-term sustainable change in the lives of
+                marginalized families.
+              </p>
+              <p>
+                Since our founding, we have impacted thousands of lives through
+                the dedicated support of volunteers and donors worldwide.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Volunteer Form Section -->
+      <section id="volunteer" class="py-5 bg-light">
+        <div class="container">
+          <h2 class="text-center mb-4 for-volunteer">Become a Volunteer</h2>
+          <div class="row justify-content-center">
+            <div class="col-lg-6">
+              <form>
+                <div class="mb-3">
+                  <label for="name" class="form-label">Full Name</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="name"
+                    placeholder="Your name"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="email" class="form-label">Email Address</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    placeholder="you@example.com"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="phone" class="form-label">Phone Number</label>
+                  <input
+                    type="tel"
+                    class="form-control"
+                    id="phone"
+                    placeholder="+1234567890"
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="interest" class="form-label"
+                    >Area of Interest</label
+                  >
+                  <select class="form-select" id="interest">
+                    <option>Education</option>
+                    <option>Healthcare</option>
+                    <option>Community Service</option>
+                    <option>Fundraising</option>
+                  </select>
+                </div>
+                <button type="submit" class="btn btn-success w-100">
+                  Submit Application
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-4 bg-dark text-white">
+      <p class="mb-0">&copy; 2025 Our NGO | Together for a Better Tomorrow</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,75 @@
+/* General Body Styles */
+body {
+  font-family: "Open Sans", sans-serif;
+  margin-top: 56px; /* prevent content hiding behind navbar */
+}
+.for-logo {
+  height: 50px;
+  width: 100px;
+  background-color: white;
+  border-radius: 7px;
+}
+
+/* Hero Section */
+.hero {
+  background: url("https://rajfoundation.co.in/wp-content/uploads/2021/03/IMG-35281-scaled.jpg")
+    no-repeat center center/cover;
+  min-height: 80vh;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  flex-direction: column;
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.hero p {
+  font-size: 2rem;
+  margin: 15px 0;
+  font-family: "Roboto";
+  color: gray;
+}
+.for-heding2 {
+  font-weight: bold;
+  text-align: center;
+}
+.for-paragraph {
+  font-family: "Roboto";
+}
+
+.for-volunteer {
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-weight: bolder;
+}
+/* Carousel images */
+.carousel-inner img {
+  height: 400px;
+  object-fit: cover;
+}
+
+/* Footer */
+footer {
+  background-color: #343a40;
+  color: white;
+  padding: 20px;
+}
+
+/* Responsive Text Sizes */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+}
